@@ -1,4 +1,4 @@
-# ScaleAgent AI — Enterprise Multi-Agent Control Dashboard
+## ScaleAgent AI — Enterprise Multi-Agent Control Dashboard
 
 ScaleAgent AI is a high-fidelity, production-grade frontend architecture engineered to manage, monitor, and optimize distributed autonomous agent clusters and vector database partitions in real time.
 
@@ -19,3 +19,6 @@ ScaleAgent AI is a high-fidelity, production-grade frontend architecture enginee
 2. Initialize node dependencies:
    ```bash
    npm install
+## 🔗 Backend Architecture Axis
+The enterprise core engine for this dashboard, engineered with FastAPI, connection pool routers, and PostgreSQL database maps, is hosted in its dedicated repository:
+👉 [Explore ScaleAgent AI Backend Engine](https://github.com/diptitechyadav-alt/DevStream-Backend)
